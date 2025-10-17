@@ -1,0 +1,27 @@
+17-10-2025-- diário de bordo
+
+usando o Heidi
+abrir--> nova--> abrir
+
+
+para executar o programa
+
+
+colocamos o programa na pasta
+C:\xampp\htdocs\mw\crud
+
+C:\xampp\htdocs\Projeto-MyQLI-PHP--09-10-2025
+
+C:\xampp\htdocs\nome do projeto
+
+
+acessamos neste endereço
+
+http://localhost/mw/crud/CRUD_editado_php/
+
+http://localhost/Projeto-MyQLI-PHP--09-10-2025
+
+
+
+
+

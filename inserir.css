@@ -1,0 +1,86 @@
+/* inserir.css */
+
+/* Estilo para o corpo e para centralizar o conteúdo */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding-top: 50px;
+    margin: 0;
+}
+
+/* Estilo para o container principal (o 'card' branco) */
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px; 
+}
+
+/* Estilo para o cabeçalho */
+h1 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    font-weight: normal;
+}
+
+/* ---------------------------------------------------- */
+/* REGRAS PARA LAYOUT VERTICAL */
+/* ---------------------------------------------------- */
+
+label {
+    /* Força o label a ficar acima do input */
+    display: block; 
+    margin-bottom: 5px; 
+    font-weight: normal; 
+}
+
+input[type="text"],
+input[type="email"] {
+    /* Faz o input preencher a largura total */
+    width: 100%; 
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 0;
+    box-sizing: border-box; 
+    margin-bottom: 15px; 
+}
+
+/* ---------------------------------------------------- */
+/* ESTILO DOS BOTÕES */
+/* ---------------------------------------------------- */
+
+.button-group {
+    margin-top: 25px;
+    /* Adiciona flexbox aqui para garantir que os botões fiquem alinhados lado a lado, 
+       especialmente com o novo botão "Voltar" */
+    display: flex; 
+    gap: 10px; /* Espaço entre os botões */
+}
+
+/* Estilo dos botões ('Gravar', 'Cancelar' e 'Voltar para o Menu Principal') */
+.button-group button,
+.button-group a {
+    padding: 5px 10px; 
+    border: 1px solid #ccc;
+    border-radius: 0; 
+    cursor: pointer;
+    text-decoration: none;
+    color: #000;
+    background-color: #f0f0f0;
+    font-size: 13px;
+    display: inline-block; /* Mantém o comportamento de bloco/linha */
+    line-height: normal;
+    text-align: center;
+}
+
+/* Efeito hover básico (opcional) */
+.button-group button:hover,
+.button-group a:hover {
+    background-color: #e0e0e0;
+}
